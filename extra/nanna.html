@@ -619,8 +619,9 @@ qbank = shufflee(qbank);
 </script>
 
 <style>
-  /* =========================================
+/* =========================================
    QUESTION CARDS
+   Metsäteema
    ========================================= */
 
 #cardArea {
@@ -632,10 +633,14 @@ qbank = shufflee(qbank);
     overflow: visible;
 }
 
-/* Kysymyskortti */
+
+/* =========================================
+   KYSYMYSKORTTI
+   ========================================= */
 
 #cardArea .card {
     box-sizing: border-box;
+
     width: 100%;
     height: 100%;
     position: absolute;
@@ -645,7 +650,8 @@ qbank = shufflee(qbank);
     justify-content: center;
     align-items: center;
 
-    padding: 35px;
+    padding: 75px 35px 65px;
+
     text-align: center;
 
     font-family: inherit;
@@ -654,28 +660,31 @@ qbank = shufflee(qbank);
     line-height: 1.4;
     letter-spacing: -0.02em;
 
-    color: #273f34;
-    background: #e4eee0 !important;
+    color: #23372D;
+    background: #DCE5D5 !important;
 
-    border: 1px solid #c5d8c0;
+    border: 1px solid #B3C2AA;
     border-radius: 22px;
 
     box-shadow:
-        0 8px 0 #cbd9c5,
-        0 15px 25px rgba(40, 70, 45, 0.12);
+        0 8px 0 #9EAF96,
+        0 15px 25px rgba(35, 55, 45, 0.15);
 
     cursor: default;
 
     animation: cardAppear 0.35s ease-out;
 }
 
-/* Koriste kortin yläosassa */
+
+/* Lehtikoriste */
 
 #cardArea .card::before {
-    content: "♡";
+    content: "❧";
+
     position: absolute;
     top: 22px;
     left: 50%;
+
     transform: translateX(-50%);
 
     width: 46px;
@@ -685,18 +694,20 @@ qbank = shufflee(qbank);
     justify-content: center;
     align-items: center;
 
-    font-size: 28px;
+    font-size: 29px;
     font-weight: 400;
 
-    color: #c98478;
-    background: #fffaf1;
+    color: #A56F54;
+    background: #FFF9E9;
 
     border-radius: 50%;
 
-    box-shadow: 0 3px 10px rgba(40, 70, 45, 0.08);
+    box-shadow:
+        0 3px 10px rgba(35, 55, 45, 0.10);
 }
 
-/* Koriste kortin alaosassa */
+
+/* Pieni koriste kortin alaosassa */
 
 #cardArea .card::after {
     content: "✦  ✳  ✦";
@@ -704,19 +715,25 @@ qbank = shufflee(qbank);
     position: absolute;
     bottom: 22px;
     left: 50%;
+
     transform: translateX(-50%);
 
-    font-size: 18px;
+    font-size: 17px;
     font-weight: 400;
     letter-spacing: 8px;
 
-    color: #8eaa8b;
+    color: #718B68;
+
     white-space: nowrap;
 }
 
-/* Kortin ilmestymisanimaatio */
+
+/* =========================================
+   KORTIN ANIMAATIO
+   ========================================= */
 
 @keyframes cardAppear {
+
     from {
         opacity: 0;
         transform: translateY(10px) scale(0.98);
@@ -726,6 +743,7 @@ qbank = shufflee(qbank);
         opacity: 1;
         transform: translateY(0) scale(1);
     }
+
 }
 
 
@@ -736,6 +754,7 @@ qbank = shufflee(qbank);
 #buttonArea {
     width: 95%;
     max-width: 760px;
+
     margin: 30px auto 0;
 
     display: flex;
@@ -745,7 +764,7 @@ qbank = shufflee(qbank);
 
 
 /* =========================================
-   NEXT QUESTION BUTTON
+   PAINIKKEET
    ========================================= */
 
 #nextButton,
@@ -771,13 +790,14 @@ qbank = shufflee(qbank);
 
     text-align: center;
 
-    color: #fffaf1;
-    background: #355e4b;
+    color: #FFF9E9;
+    background: #2F5542;
 
-    border: none;
+    border: 1px solid #284838;
     border-radius: 13px;
 
-    box-shadow: 0 4px 0 #244634;
+    box-shadow:
+        0 4px 0 #203C2F;
 
     cursor: pointer;
     user-select: none;
@@ -788,55 +808,69 @@ qbank = shufflee(qbank);
         box-shadow 0.2s ease;
 }
 
-/* Nuoli painikkeeseen */
+
+/* Nuoli "Uusi kysymys" -painikkeeseen */
 
 #nextButton::after {
     content: "→";
+
     font-size: 1.3rem;
     font-weight: 400;
+
     transition: transform 0.2s ease;
 }
+
 
 /* Uudelleenaloituksen symboli */
 
 #restartButton::after {
     content: "↻";
+
     font-size: 1.3rem;
     font-weight: 400;
 }
+
 
 /* Hover */
 
 #nextButton:hover,
 #restartButton:hover {
-    background: #426e57;
+    background: #3D6952;
+
     transform: translateY(-2px);
-    box-shadow: 0 6px 0 #244634;
+
+    box-shadow:
+        0 6px 0 #203C2F;
 }
+
 
 #nextButton:hover::after {
     transform: translateX(4px);
 }
+
 
 /* Painallus */
 
 #nextButton:active,
 #restartButton:active {
     transform: translateY(3px);
-    box-shadow: 0 1px 0 #244634;
+
+    box-shadow:
+        0 1px 0 #203C2F;
 }
+
 
 /* Näppäimistökohdistus */
 
 #nextButton:focus-visible,
 #restartButton:focus-visible {
-    outline: 3px solid #c98478;
+    outline: 3px solid #A56F54;
     outline-offset: 5px;
 }
 
 
 /* =========================================
-   COMPLETED ACTIVITY
+   TEHTÄVÄ VALMIS
    ========================================= */
 
 #cardArea #done {
@@ -854,32 +888,36 @@ qbank = shufflee(qbank);
     padding: 35px;
 
     text-align: center;
+
     font-family: inherit;
     font-size: clamp(1.5rem, 3vw, 2rem);
     font-weight: 700;
 
-    color: #355e4b;
-    background: #e4eee0;
+    color: #23372D;
+    background: #DCE5D5;
 
-    border: 1px solid #c5d8c0;
+    border: 1px solid #B3C2AA;
     border-radius: 22px;
 
     box-shadow:
-        0 8px 0 #cbd9c5,
-        0 15px 25px rgba(40, 70, 45, 0.12);
+        0 8px 0 #9EAF96,
+        0 15px 25px rgba(35, 55, 45, 0.15);
 
     animation: cardAppear 0.35s ease-out;
 }
 
+
 #cardArea #done::before {
-    content: "✿";
+    content: "❧";
+
     display: block;
 
     margin-bottom: 20px;
 
     font-size: 3rem;
     font-weight: 400;
-    color: #8eaa8b;
+
+    color: #718B68;
 }
 
 
@@ -888,12 +926,16 @@ qbank = shufflee(qbank);
    ========================================= */
 
 #hello {
-    background-image: url("/img/kansikuvat/kurssivalikot/flashcard.jpg");
+    background-image:
+        url("/img/kansikuvat/kurssivalikot/flashcard.jpg");
+
     background-position: center;
     background-size: cover;
 
-    border-radius: 0.75rem 0.75rem 0 0;
+    border-radius:
+        0.75rem 0.75rem 0 0;
 }
+
 
 #hello h {
     font-size: 2.5em !important;
@@ -901,56 +943,7 @@ qbank = shufflee(qbank);
 
 
 /* =========================================
-   DARK MODE
-   ========================================= */
-
-html.dark #cardArea .card,
-html.dark #cardArea #done {
-    color: #e9f0e7;
-    background: #304a39 !important;
-
-    border-color: #4e6a51;
-
-    box-shadow:
-        0 8px 0 #263b2e,
-        0 15px 25px rgba(0, 0, 0, 0.2);
-}
-
-html.dark #cardArea .card::before {
-    color: #ab675c;
-    background: #e6e6d8;
-}
-
-html.dark #cardArea .card::after {
-    color: #9fb79d;
-}
-
-html.dark #cardArea #done::before {
-    color: #9fb79d;
-}
-
-html.dark #nextButton,
-html.dark #restartButton {
-    color: #fffaf1;
-    background: #567e62;
-
-    box-shadow: 0 4px 0 #294632;
-}
-
-html.dark #nextButton:hover,
-html.dark #restartButton:hover {
-    background: #668f71;
-    box-shadow: 0 6px 0 #294632;
-}
-
-html.dark #nextButton:active,
-html.dark #restartButton:active {
-    box-shadow: 0 1px 0 #294632;
-}
-
-
-/* =========================================
-   MOBILE
+   MOBIILI
    ========================================= */
 
 @media (max-width: 600px) {
@@ -958,39 +951,55 @@ html.dark #restartButton:active {
     #cardArea {
         width: 100%;
         height: 300px;
+
         margin-top: 20px;
     }
 
+
     #cardArea .card,
     #cardArea #done {
-        padding: 75px 22px 60px;
-        font-size: clamp(1.2rem, 5vw, 1.5rem);
+        padding:
+            70px 22px 60px;
+
+        font-size:
+            clamp(1.2rem, 5vw, 1.5rem);
+
         border-radius: 18px;
     }
 
+
     #cardArea .card::before {
         top: 18px;
+
         width: 40px;
         height: 40px;
-        font-size: 24px;
+
+        font-size: 25px;
     }
+
 
     #cardArea .card::after {
         bottom: 18px;
-        font-size: 15px;
+
+        font-size: 14px;
     }
+
 
     #buttonArea {
         width: 100%;
+
         margin-top: 28px;
     }
+
 
     #nextButton,
     #restartButton {
         width: 100%;
         min-width: 0;
+
         padding: 15px 20px;
     }
+
 }
 
 
@@ -1005,10 +1014,12 @@ html.dark #restartButton:active {
         animation: none;
     }
 
+
     #nextButton,
     #restartButton,
     #nextButton::after {
         transition: none;
     }
+
 }
   </style>
