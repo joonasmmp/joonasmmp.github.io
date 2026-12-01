@@ -34,13 +34,13 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
   align-items: end;
   gap: 1.5rem;
   margin: 1.25rem 0;
-  padding: clamp(1.5rem, 5vw, 3.625rem);
+  padding: clamp(1.5rem, 5vw, 0.7rem);
   color: #fff9e9;
 }
 
 #content .jpel-hero h1 {
   margin: 0;
-  font: normal clamp(1.75rem, 5.5vw, 4.7rem) / 1.05 Georgia, serif;
+  font: normal clamp(1.75rem, 4.5vw, 4.7rem) / 1.05 Georgia, serif;
   letter-spacing: -0.035em;
   overflow-wrap: anywhere;
 }
