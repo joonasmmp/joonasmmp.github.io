@@ -2401,6 +2401,54 @@ video {
   background-image: none;
 }
 
+.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity));
+}
+
+.bg-harmaa {
+  --tw-bg-opacity: 1;
+  background-color: rgb(237 239 241 / var(--tw-bg-opacity));
+}
+
+.bg-paperi {
+  --tw-bg-opacity: 1;
+  background-color: rgb(247 245 238 / var(--tw-bg-opacity));
+}
+
+.bg-salvia {
+  --tw-bg-opacity: 1;
+  background-color: rgb(233 238 226 / var(--tw-bg-opacity));
+}
+
+.bg-hiekka {
+  --tw-bg-opacity: 1;
+  background-color: rgb(238 232 218 / var(--tw-bg-opacity));
+}
+
+.bg-metsa {
+  --tw-bg-opacity: 1;
+  background-color: rgb(25 63 51 / var(--tw-bg-opacity));
+}
+
+.bg-sininen {
+  background-color: rgb(0 118 161)
+}
+
+.hover\:bg-sininen-2:hover {
+  background-color: rgb(0, 154, 214)
+}
+
+.bg-gray-200 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(229 231 235 / var(--tw-bg-opacity));
+}
+
+.bg-blue-600 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity));
+}
+
 .decoration-slice {
   -webkit-box-decoration-break: slice;
           box-decoration-break: slice;
@@ -4339,85 +4387,6 @@ video {
     background-color: rgb(59 130 246 / var(--tw-bg-opacity));
   }
 
-/// OMAA SETTIÄ
-
-.bg-white {
-  --tw-bg-opacity: 1;
-  background-color: rgb(255 255 255 / var(--tw-bg-opacity));
-}
-
-.bg-harmaa {
-  --tw-bg-opacity: 1;
-  background-color: rgb(237 239 241 / var(--tw-bg-opacity));
-}
-
-.bg-paperi {
-  --tw-bg-opacity: 1;
-  background-color: rgb(247 245 238 / var(--tw-bg-opacity));
-}
-
-.bg-salvia {
-  --tw-bg-opacity: 1;
-  background-color: rgb(233 238 226 / var(--tw-bg-opacity));
-}
-
-.bg-hiekka {
-  --tw-bg-opacity: 1;
-  background-color: rgb(238 232 218 / var(--tw-bg-opacity));
-}
-
-.bg-metsa {
-  --tw-bg-opacity: 1;
-  background-color: rgb(25 63 51 / var(--tw-bg-opacity));
-}
-
-.bg-sininen {
-  background-color: rgb(0 118 161)
-}
-
-.hover\:bg-sininen-2:hover {
-  background-color: rgb(0, 154, 214)
-}
-
-.bg-gray-200 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(229 231 235 / var(--tw-bg-opacity));
-}
-
-.bg-blue-600 {
-  --tw-bg-opacity: 1;
-  background-color: rgb(37 99 235 / var(--tw-bg-opacity));
-}
-
 }
 
 
-/* Julkaisukortit ja kansikuvan alla oleva esittelylaatikko */
-#content div.w-full.p-3:has(> div.relative > [id="categories"]),
-#content #randImg + div.flex.w-full.p-3 {
-  border: 1px solid #b6c1b6;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-}
-
-/* Esittelylaatikolle lämpimämpi reunus vaaleassa tilassa */
-html:not(.dark) #content #randImg + div.flex.w-full.p-3 {
-  border-color: #c5baa4;
-}
-
-/* Kortti ei nouse hiirellä. Otsikon alleviivaus kertoo, että se on linkki. */
-#content div.w-full.p-3:has(> div.relative > [id="categories"]):hover {
-  transform: none;
-}
-
-#content div.w-full.p-3:has(> div.relative > [id="categories"])
-  > div.relative > a:is(:hover, :focus-visible) > div.font-bold.text-xl {
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
-}
-
-/* Tummassa tilassa hillitympi reunus */
-html.dark #content div.w-full.p-3:has(> div.relative > [id="categories"]),
-html.dark #content #randImg + div.flex.w-full.p-3 {
-  border-color: #3a4340;
-}
