@@ -10,8 +10,8 @@
   {{if not .IsHome}}<h2 class="text-4xl dark:text-white mb-3">{{ humanize .Title }}</h2>{{end}}
     {{if .IsHome}}
     
-      <div class="flex bg-white w-full p-3 lg:max-w-full mt-5 dark:bg-warmgray-800 text-gray-700 text-base pb-5 dark:text-gray-300" 
-    style="border-radius:0.5rem;overflow:hidden;margin-bottom:1.25em;height:fit-content">Tällä sivulla löydät materiaalia ja tehtäviä lukion englannin opiskelua varten. Välikosta voit valita kurssikohtaiset materiaalit tai vapaasti tutkia muuta sisältöä.</div>
+      <div class="bg-metsa w-full p-3 lg:max-w-full lg:flex dark:bg-warmgray-800"><h1 id="page-title">Englannin<br>kurssimateriaalit</h1><p></p>Lukion englannin materiaalit moduuleittain.</p></pLukion></div>
+    
     <h2 class="text-2xl dark:text-white mb-3 ml-2 lg:ml-0">Uusimmat julkaisut</h2>
     {{.Scratch.Set "Paginator" (.Paginate (where .Site.RegularPages "Type" "post") (.Site.Params.paginator_pages) )}}
     {{else}}
