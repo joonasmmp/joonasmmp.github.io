@@ -10,37 +10,6 @@
   {{if not .IsHome}}<h2 class="text-4xl dark:text-white mb-3">{{ humanize .Title }}</h2>{{end}}
     {{if .IsHome}}
     
-  <script>
-    const images = [
-    "https://joonasmmp.github.io/img/kansikuvat/etusivu/ph3.jpg",
-    "https://joonasmmp.github.io/img/kansikuvat/etusivu/ph4.jpg"
-    ];
-    
-    function addCSS(css){
-  var elem=document.createElement('style');
-  if(elem.styleSheet && !elem.sheet)elem.styleSheet.cssText=css;
-  else elem.appendChild(document.createTextNode(css));
-  document.getElementsByTagName('head')[0].appendChild(elem); 
-}
-
-    document.addEventListener('DOMContentLoaded', _ => {
-  [...document.getElementsByClassName('randImg')].forEach(e => {
-    const randImageIndex = ~~(Math.random() * images.length);
-    addCSS("div#randImg {background: url("+images[randImageIndex]+")}")
-  }); 
-});
-  </script>
-<style>
-#randImg {
-  border-radius: 0;
-
-  @media (min-width: 768px) {
-    border-radius: 0.5rem;
-  }
-}
-</style>
-
-
     <div id="randImg" class="randImg bg-white w-full p-3 lg:max-w-full lg:flex mt-5 dark:bg-warmgray-800 text-gray-700 text-base pb-5 dark:text-gray-300 h-48 md:h-48 lg:h-52" 
     style="overflow:hidden;margin-bottom:1.25em;;background-size: cover;background-repeat: no-repeat;background-position: center;"></div>
     <div class="flex bg-white w-full p-3 lg:max-w-full mt-5 dark:bg-warmgray-800 text-gray-700 text-base pb-5 dark:text-gray-300" 
