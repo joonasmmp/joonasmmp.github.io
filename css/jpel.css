@@ -64,3 +64,19 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
     display: none;
   }
 }
+
+@media (max-width: 640px) {
+  #content .jpel-hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+  }
+
+  #content .jpel-hero h1 {
+    overflow-wrap: anywhere;
+  }
+
+  #content img,
+  #content svg {
+    max-width: 100%;
+  }
+}
