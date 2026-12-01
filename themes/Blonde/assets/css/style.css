@@ -1212,6 +1212,26 @@ Ensure the default browser behavior of the `hidden` attribute.
   background-color: rgb(237 239 241 / var(--tw-bg-opacity));
 }
 
+.bg-paperi {
+  --tw-bg-opacity: 1;
+  background-color: rgb(247 245 238 / var(--tw-bg-opacity));
+}
+
+.bg-salvia {
+  --tw-bg-opacity: 1;
+  background-color: rgb(233 238 226 / var(--tw-bg-opacity));
+}
+
+.bg-hiekka {
+  --tw-bg-opacity: 1;
+  background-color: rgb(238 232 218 / var(--tw-bg-opacity));
+}
+
+.bg-metsa {
+  --tw-bg-opacity: 1;
+  background-color: rgb(25 63 51 / var(--tw-bg-opacity));
+}
+
 .bg-sininen {
   background-color: rgb(0 118 161)
 }
