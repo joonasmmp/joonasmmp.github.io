@@ -10,7 +10,12 @@
   {{if not .IsHome}}<h2 class="text-4xl dark:text-white mb-3">{{ humanize .Title }}</h2>{{end}}
     {{if .IsHome}}
     
-      <div class="bg-metsa w-full p-3 lg:max-w-full lg:flex dark:bg-warmgray-800"><h1 id="page-title">Englannin<br>kurssimateriaalit</h1><p></p>Lukion englannin materiaalit moduuleittain.</p></pLukion></div>
+      <section class="jpel-hero bg-metsa" aria-labelledby="jpel-hero-title">
+  <div>
+    <h1 id="jpel-hero-title">Englannin kurssimateriaalit</h1>
+    <p>Lukion englannin materiaalit moduuleittain.</p>
+  </div> <span class="jpel-hero-mark" aria-hidden="true">Aa</span>
+</section>
     
     <h2 class="text-2xl dark:text-white mb-3 ml-2 lg:ml-0">Uusimmat julkaisut</h2>
     {{.Scratch.Set "Paginator" (.Paginate (where .Site.RegularPages "Type" "post") (.Site.Params.paginator_pages) )}}
