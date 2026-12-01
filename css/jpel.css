@@ -1,4 +1,4 @@
-/* Julkaisukortit ja kansikuvan alla oleva esittelylaatikko */
+/* Julkaisukortit, kansikuvan alla oleva esittelylaatikko */
 #content div.w-full.p-3:has(> div.relative > [id="categories"]),
 #content #randImg + div.flex.w-full.p-3 {
   border: 1px solid #b6c1b6;
