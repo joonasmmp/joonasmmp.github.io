@@ -1,5 +1,6 @@
 ---
-title: "Teema 1: War & Peace - yhdistä sanat 2"
+title: "Teema 1: War & Peace"
+subtitle: "Yhdistä sanat 2"
 date: 2022-6-1
 draft: false
 type: page

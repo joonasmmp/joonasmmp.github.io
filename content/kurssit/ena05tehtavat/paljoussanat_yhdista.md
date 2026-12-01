@@ -1,5 +1,6 @@
 ---
-title: "Paljoussanat: yhdistä termit"
+title: "Paljoussanat"
+subtitle: "Yhdistä termit"
 date: 2022-6-1
 weight: 11
 draft: false

@@ -1,5 +1,6 @@
 ---
-title: "Paljoussanat: Alkutesti"
+title: "Paljoussanat"
+subtitle: "Alkutesti"
 date: 2022-9-18
 draft: false
 weight: 12

@@ -1,5 +1,6 @@
 ---
 title: "Teemasanasto: FIN-ENG"
+subtitle: "Flashcards"
 date: 2022-6-1
 draft: false
 type: page

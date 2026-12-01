@@ -1,5 +1,6 @@
 ---
-title: "2. Infinitiivi ja -ing: Lopputesti"
+title: "Infinitiivi ja -ing: Lopputesti"
+subtitle: "Lopputestimonivalinta"
 date: 2022-5-1
 draft: false
 weight: 22

@@ -1,5 +1,6 @@
 ---
-title: "Teema 4: Information & Communications technology - Yhdistä"
+title: "Teema 4: Information & Communications technology"
+subtitle: "Yhdistä sanat"
 date: 2022-6-1
 draft: false
 type: page

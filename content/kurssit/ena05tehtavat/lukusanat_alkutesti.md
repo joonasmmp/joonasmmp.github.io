@@ -1,5 +1,6 @@
 ---
-title: "Lukusanat: Alkutesti"
+title: "Lukusanat"
+subtitle: "Alkutesti"
 date: 2022-9-18
 draft: false
 weight: 32

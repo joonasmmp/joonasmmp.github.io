@@ -1,5 +1,6 @@
 ---
-title: "Teema 3: Traffic - yhdistä sanat"
+title: "Teema 3: Traffic"
+subtitle: "Yhdistä sanat"
 date: 2022-6-1
 draft: false
 type: page

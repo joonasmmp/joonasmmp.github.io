@@ -1,5 +1,6 @@
 ---
-title: "Prepositioilmaisuja: Flashcard"
+title: "Prepositioilmaisuja"
+subtitle: "Flashcards"
 date: 2022-1-11
 draft: false
 weight: 52
