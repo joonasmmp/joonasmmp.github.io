@@ -59,3 +59,8 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
     display: none;
   }
 }
+.jpel-hero-mark {
+  display: block;
+  width: clamp(3rem, 8vw, 7rem);
+  height: auto;
+}
