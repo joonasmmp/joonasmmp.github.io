@@ -11,6 +11,11 @@ html:not(.dark) #content #randImg + div.flex.w-full.p-3 {
   border-color: #c5baa4;
 }
 
+/* Kortti ei nouse hiirellä. Otsikon alleviivaus kertoo, että se on linkki. */
+#content div.w-full.p-3:has(> div.relative > [id="categories"]):hover {
+  transform: none;
+}
+
 #content div.w-full.p-3:has(> div.relative > [id="categories"])
   > div.relative > a:is(:hover, :focus-visible) > div.font-bold.text-xl {
   text-decoration: underline;
@@ -29,13 +34,13 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
   align-items: end;
   gap: 1.5rem;
   margin: 1.25rem 0;
-  padding: clamp(1.5rem, 5vw, 0.7rem);
+  padding: clamp(1.5rem, 4.5vw, 0.625rem);
   color: #fff9e9;
 }
 
 #content .jpel-hero h1 {
   margin: 0;
-  font: normal clamp(1.75rem, 4.5vw, 4.7rem) / 1.05 Georgia, serif;
+  font: normal clamp(1.75rem, 5.5vw, 4.7rem) / 1.05 Georgia, serif;
   letter-spacing: -0.035em;
   overflow-wrap: anywhere;
 }
@@ -58,17 +63,4 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
   .jpel-hero-mark {
     display: none;
   }
-}
-.jpel-hero-mark {
-  display: block;
-  width: clamp(3rem, 8vw, 7rem);
-  height: auto;
-}
-
-#content .jpel-hero .jpel-hero-mark {
-  display: block;
-  width: 1.2em;
-  height: auto;
-  background-color: #fff9e9;
-  mask: url("../img/jpel-merkki.svg") center / contain no-repeat;
 }
