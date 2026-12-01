@@ -254,3 +254,50 @@ div#toc li {
 #divtoc2 {
   margin-top: -1em;
 }
+
+/* V2: paperi, metsänvihreä ja salvia */
+:root {
+  --v2-paper: #f7f5ee;
+  --v2-ink: #192c26;
+  --v2-green: #193f33;
+  --v2-cream: #fff9e9;
+  --v2-sage: #e9eee2;
+  --v2-line: #b6c1b6;
+  --v2-serif: Georgia, "Times New Roman", serif;
+}
+
+/* Leipätekstissä säilyy nykyisen teeman kaltainen järjestelmäfontti. */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Vain fontti ja paino vaihtuvat, eivät otsikoiden koot tai välit. */
+h1,
+.content :is(h2, h3) {
+  font-family: var(--v2-serif);
+  font-weight: 400;
+}
+
+/* Värimuutokset vain vaaleaan tilaan. */
+html:not(.dark) body:not(.dark) {
+  background-color: var(--v2-paper);
+  color: var(--v2-ink);
+}
+
+.content h2:not(.dark *) {
+  background-color: var(--v2-sage);
+  color: var(--v2-green);
+}
+
+.content blockquote:not(.dark *) {
+  background-color: var(--v2-sage);
+  border-left: 2px solid var(--v2-line);
+}
+
+.content a:not(.dark *),
+div#sisalto a:not(.dark *) {
+  color: var(--v2-green);
+  background-image: none;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
