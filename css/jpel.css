@@ -65,9 +65,10 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
   height: auto;
 }
 
-#content .jpel-hero img.jpel-hero-mark {
-  width: 48px;
-  max-width: 100%;
+#content .jpel-hero .jpel-hero-mark {
+  display: block;
+  width: 1.2em;
   height: auto;
-  filter: brightness(0) invert(1);
+  background-color: #fff9e9;
+  mask: url("../img/jpel-merkki.svg") center / contain no-repeat;
 }
