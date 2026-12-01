@@ -96,11 +96,11 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
 }
 
 /* Normaali tila */
-.kilu-logo {
+#kilu-logo {
   filter: none;
 }
 
 /* Tumma tila */
-.dark .kilu-logo {
+.dark #kilu-logo {
   filter: invert(0.9);
 }
