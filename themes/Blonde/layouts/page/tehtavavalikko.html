@@ -44,8 +44,6 @@
         {{ if .Site.Params.widgets.display }}
         <div class="hidden lg:block lg:col-span-1" style="border-radius: 0.5rem; overflow: hidden;
         margin-bottom: 1.25em; height: fit-content;">
-            {{ partial "widgets/category.html" . }}
-            {{ partial "widgets/tags.html" . }}
             {{ partial "widgets/recent.html" . }}
         </div>
         {{ end }}

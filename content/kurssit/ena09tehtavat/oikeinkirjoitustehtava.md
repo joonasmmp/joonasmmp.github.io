@@ -1,5 +1,6 @@
 ---
 title: "Yleisimmät kirjoitusvirheet"
+subtitle: "Korjaa ne"
 date: 2022-2-1
 draft: false
 weight: 89

@@ -94,3 +94,13 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
     padding: 0.6rem 0.9rem;
   }
 }
+
+/* Normaali tila */
+.kilu-logo {
+  filter: none;
+}
+
+/* Tumma tila */
+html.dark .kilu-logo {
+  filter: invert(0.9);
+}
