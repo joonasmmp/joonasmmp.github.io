@@ -1,5 +1,6 @@
 ---
-title: "ENA2 - Englanti globaalina kielenä"
+title: "ENA2"
+subtitle: "Englanti globaalina kielenä"
 date: 2021-04-26
 draft: false
 type: page

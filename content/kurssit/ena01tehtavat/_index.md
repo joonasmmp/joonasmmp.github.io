@@ -1,6 +1,6 @@
 ---
 title: "ENA1"
-subtitle: "Opiskelutaidot & kieli-identiteetti"
+subtitle: "Opiskelutaidot ja kieli-identiteetin rakentaminen"
 date: 2021-04-26
 draft: false
 type: page

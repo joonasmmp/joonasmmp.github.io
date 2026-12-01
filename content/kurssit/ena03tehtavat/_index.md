@@ -1,5 +1,6 @@
 ---
-title: "ENA3 - Kieli & kulttuuri"
+title: "ENA3"
+subtitle: "Englannin kieli ja kulttuuri luovan ilmaisun välineenä"
 date: 2021-04-26
 draft: false
 type: page

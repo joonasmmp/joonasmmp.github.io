@@ -1,5 +1,6 @@
 ---
-title: "ENA4 - Kieli vaikuttamisen välineenä"
+title: "ENA4"
+subtitle: "Englannin kieli vaikuttamisen välineenä"
 date: 2021-04-26
 draft: false
 type: page

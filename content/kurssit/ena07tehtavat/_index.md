@@ -1,5 +1,6 @@
 ---
-title: "ENA7 - Ympäristö & Kestävä elämäntapa"
+title: "ENA7"
+subtitle: "Ympäristö ja kestävä elämäntapa"
 date: 2021-04-26
 draft: false
 type: page

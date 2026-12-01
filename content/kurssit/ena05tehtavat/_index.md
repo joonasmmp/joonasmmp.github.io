@@ -1,5 +1,6 @@
 ---
-title: "ENA5 - Tiede & tulevaisuus"
+title: "ENA5"
+subtitle: "Kestävä tulevaisuus ja tiede"
 date: 2021-04-26
 draft: false
 type: page

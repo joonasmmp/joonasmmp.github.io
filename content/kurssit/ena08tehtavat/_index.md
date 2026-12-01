@@ -1,5 +1,6 @@
 ---
-title: "ENA8 - Puhe ja viestintä vai mikä olikaan"
+title: "ENA8"
+subtitle: "Viesti ja vaikuta puhuen"
 date: 2021-04-26
 draft: false
 type: page
