@@ -1,5 +1,6 @@
 ---
-title: "ENA1 - Opiskelutaidot & kieli-identiteetti"
+title: "ENA1"
+subtitle: "Opiskelutaidot & kieli-identiteetti"
 date: 2021-04-26
 draft: false
 type: page

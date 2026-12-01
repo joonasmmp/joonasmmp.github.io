@@ -16,10 +16,11 @@
   <section class="jpel-hero bg-metsa" aria-labelledby="jpel-hero-title">
   <div>
     <h1 id="jpel-hero-title">{{.Title}}</h1>
+    <p>{{.Subtitle}}</p>
   </div> <span class="jpel-hero-mark" aria-hidden="true">Aa</span>
 </section>
 
-            <div class="bg-white dark:bg-warmgray-800 p-5 my-4" style="border-radius: 0.5rem; overflow: hidden;
+           <div class="bg-white dark:bg-warmgray-800 p-5 my-4" style="border-radius: 0.5rem; overflow: hidden;
             margin-bottom: 1.25em; height: fit-content;font-family: 'Open Sans'">
                 {{ if .Params.image }}
                 <img class="py-4" src="{{ .Params.image | absURL }}">
