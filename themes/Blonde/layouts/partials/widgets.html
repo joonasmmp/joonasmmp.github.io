@@ -1,4 +1,4 @@
-<div id="widgets" class="hidden bg-hiekka lg:block lg:col-span-1" style="border-radius:.5rem;box-shadow:0 4px 10px rgb(128 128 128/.1);overflow:hidden;margin-bottom:1.25em;height:fit-content",>
+<div class="hidden bg-hiekka lg:block lg:col-span-1" style="overflow:hidden;margin-bottom:1.25em;height:fit-content;border:3px;margin-left:1em;margin-top:1.20em;",>
     {{ $root := . }}
     {{ with (default .Site.Params.widgets.widgets .Params.widgets) -}}
         {{ range $widget := . }}
