@@ -10,7 +10,7 @@ $(document).ready(function() {
 
   var currentQuestion = 0;
   var qbank = [
-["Tycker du om korv?", "images/korv.jpg"]
+["Tycker du om korv?", "images/korv.jpg"],
 ["Vilken är din favoritfilm och varför tycker du om den?"],
 ["Om du kunde resa vart som helst i världen, vart skulle du åka?"],
 ["Vad är ditt drömjobb och varför?"],
@@ -597,9 +597,11 @@ qbank = shufflee(qbank);
 
  
 function beginActivity() {
+
     $("#cardArea").empty();
 
-    if (currentQuestion == qbank.length) {
+    if (currentQuestion >= qbank.length) {
+
         $("#buttonArea").empty();
 
         $("#buttonArea").append(
@@ -619,33 +621,20 @@ function beginActivity() {
     var content = '';
 
     if (image) {
-        content += '<img class="questionImage" src="' + image + '" alt="">';
-    }
-
-    content += '<div class="questionText">' + question + '</div>';
-
-    $("#cardArea").append(
-        '<div id="card1" class="card">' + content + '</div>'
-    );
-    var item = qbank[currentQuestion];
-
-    var cardContent = '';
-
-    if (item.image) {
-        cardContent +=
+        content +=
             '<img class="questionImage" src="' +
-            item.image +
+            image +
             '" alt="">';
     }
 
-    cardContent +=
+    content +=
         '<div class="questionText">' +
-        item.question +
+        question +
         '</div>';
 
     $("#cardArea").append(
         '<div id="card1" class="card">' +
-        cardContent +
+        content +
         '</div>'
     );
 }
