@@ -1,4 +1,4 @@
-<div id="otsikko">Nannas diskuteringkorner></div>
+<div id="otsikko">Nannas diskuteringkorner</div>
 <div id="cardArea"></div>
 <div id="buttonArea" class="grid grid-cols-1"></div>
 
@@ -483,24 +483,43 @@ body {
 
 }
 
+/* Kuvallisen kortin asettelu */
+#cardArea .card:has(.questionImage) {
+    flex-direction: row;
+    gap: 35px;
+
+    padding: 65px 45px 60px;
+}
+
+/* Kuva */
 .questionImage {
-    width: 100%;
-    max-width: 420px;
-    max-height: 160px;
+    width: 42%;
+    max-width: 300px;
+    max-height: 260px;
 
-    object-fit: cover;
+    object-fit: contain;
 
-    margin-bottom: 22px;
+    margin: 0;
 
-    border-radius: 14px;
+    border-radius: 16px;
     border: 1px solid #B3C2AA;
 
     box-shadow:
-        0 4px 12px rgba(35, 55, 45, 0.15);
+        0 5px 15px rgba(35, 55, 45, 0.15);
+
+    flex-shrink: 0;
 }
 
+/* Kysymysteksti */
 .questionText {
+    flex: 1;
     max-width: 600px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
 }
 
 #cardArea {
@@ -513,24 +532,30 @@ body {
         height: 390px;
     }
 
+#cardArea .card:has(.questionImage) {
+    flex-direction: column;
+    gap: 18px;
+
+    padding: 60px 22px 55px;
+}
+
 .questionImage {
-    width: 100%;
-    max-width: 420px;
+    width: auto;
+    max-width: 90%;
     max-height: 170px;
 
-    object-fit: cover;
-
-    margin-bottom: 20px;
-
-    border-radius: 14px;
-    border: 1px solid #B3C2AA;
-
-    box-shadow: 0 4px 12px rgba(35, 55, 45, 0.15);
+    object-fit: contain;
 }
 
 .questionText {
-    max-width: 600px;
+    flex: 0;
 }
+}
+
+.div #otsikko {
+    font-family: "Georgia", serif;
+    text-align: center;
+    font-size: 1rem,2vh,3rem;
 }
 
   </style>
