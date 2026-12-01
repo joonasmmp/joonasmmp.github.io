@@ -64,3 +64,10 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
   width: clamp(3rem, 8vw, 7rem);
   height: auto;
 }
+
+#content .jpel-hero img.jpel-hero-mark {
+  width: 48px;
+  max-width: 100%;
+  height: auto;
+  filter: brightness(0) invert(1);
+}
