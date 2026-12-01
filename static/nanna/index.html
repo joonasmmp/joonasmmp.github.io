@@ -1,3 +1,4 @@
+<div id="otsikko">Nannas diskuteringkorner>/div>
 <div id="cardArea"></div>
 <div id="buttonArea" class="grid grid-cols-1"></div>
 
@@ -9,6 +10,7 @@ $(document).ready(function() {
 
   var currentQuestion = 0;
   var qbank = [
+["Tycker du om korv?", "images/korv.jpg"]
 ["Vilken är din favoritfilm och varför tycker du om den?"],
 ["Om du kunde resa vart som helst i världen, vart skulle du åka?"],
 ["Vad är ditt drömjobb och varför?"],
@@ -594,16 +596,59 @@ qbank = shufflee(qbank);
   seuraava();
 
  
- 	function beginActivity() {
+function beginActivity() {
     $("#cardArea").empty();
-    $("#cardArea").append('<div id="card1" class="card">' + qbank[currentQuestion] + '</div>');
+
     if (currentQuestion == qbank.length) {
-      $("#cardArea").empty();
-      $("#buttonArea").empty();
-      $("#buttonArea").append('<div id="restartButton" onClick="window.location.reload()">Aloita alusta</div>');
-      $("#cardArea").append('<div id="done">Tehtävä suoritettu</div>');
+        $("#buttonArea").empty();
+
+        $("#buttonArea").append(
+            '<div id="restartButton" onClick="window.location.reload()">Börja om</div>'
+        );
+
+        $("#cardArea").append(
+            '<div id="done">Uppgiften är klar!</div>'
+        );
+
+        return;
     }
-  }
+
+    var question = qbank[currentQuestion][0];
+    var image = qbank[currentQuestion][1];
+
+    var content = '';
+
+    if (image) {
+        content += '<img class="questionImage" src="' + image + '" alt="">';
+    }
+
+    content += '<div class="questionText">' + question + '</div>';
+
+    $("#cardArea").append(
+        '<div id="card1" class="card">' + content + '</div>'
+    );
+    var item = qbank[currentQuestion];
+
+    var cardContent = '';
+
+    if (item.image) {
+        cardContent +=
+            '<img class="questionImage" src="' +
+            item.image +
+            '" alt="">';
+    }
+
+    cardContent +=
+        '<div class="questionText">' +
+        item.question +
+        '</div>';
+
+    $("#cardArea").append(
+        '<div id="card1" class="card">' +
+        cardContent +
+        '</div>'
+    );
+}
   
   function seuraava() {
     $("#buttonArea").append('<div id="nextButton">Nästa fråga, tack</div>');
@@ -996,4 +1041,55 @@ body {
     }
 
 }
+
+.questionImage {
+    width: 100%;
+    max-width: 420px;
+    max-height: 160px;
+
+    object-fit: cover;
+
+    margin-bottom: 22px;
+
+    border-radius: 14px;
+    border: 1px solid #B3C2AA;
+
+    box-shadow:
+        0 4px 12px rgba(35, 55, 45, 0.15);
+}
+
+.questionText {
+    max-width: 600px;
+}
+
+#cardArea {
+    height: 420px;
+}
+
+@media (max-width: 600px) {
+
+    #cardArea {
+        height: 390px;
+    }
+
+.questionImage {
+    width: 100%;
+    max-width: 420px;
+    max-height: 170px;
+
+    object-fit: cover;
+
+    margin-bottom: 20px;
+
+    border-radius: 14px;
+    border: 1px solid #B3C2AA;
+
+    box-shadow: 0 4px 12px rgba(35, 55, 45, 0.15);
+}
+
+.questionText {
+    max-width: 600px;
+}
+}
+
   </style>
