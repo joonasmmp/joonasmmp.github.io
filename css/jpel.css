@@ -11,12 +11,7 @@ html:not(.dark) #content #randImg + div.flex.w-full.p-3 {
   border-color: #c5baa4;
 }
 
-/* Kortti ei nouse hiirellä. Otsikon alleviivaus kertoo, että se on linkki. */
-#content div.w-full.p-3:has(> div.relative > [id="categories"]):hover {
-  transform: none;
-}
-
-#content div.w-full.p-3:has(> div.relative > [id="categories"])
+#content div.w-full.p-3:has(> div.relative > [id="categories"], [id="sivupalkki"])
   > div.relative > a:is(:hover, :focus-visible) > div.font-bold.text-xl {
   text-decoration: underline;
   text-underline-offset: 0.18em;
