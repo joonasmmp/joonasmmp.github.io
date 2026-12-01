@@ -2158,4 +2158,106 @@ Ensure the default browser behavior of the `hidden` attribute.
     border-color: #d3d6da;
   }
 
+/* JPEL / v2 */
+:root {
+  --jpel-paper: #f7f5ee;
+  --jpel-ink: #192c26;
+  --jpel-muted: #495b51;
+  --jpel-green: #193f33;
+  --jpel-cream: #fff9e9;
+  --jpel-sage: #e9eee2;
+  --jpel-sand: #eee8da;
+  --jpel-line: #b6c1b6;
+  --jpel-sand-line: #c5baa4;
+  --jpel-serif: Georgia, "Times New Roman", serif;
+}
+
+/* Leipäteksti järjestelmäfontilla, otsikot Georgialla. */
+body.font-sans {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+nav.bg-gray-800 > .bg-gray-800 .tracking-tight,
+#content :is(h1, h2),
+#content .panel > p.text-xl,
+#content div.bg-white.w-full.p-3:has(> div.relative > [id="categories"])
+  > div.relative > a > div.font-bold.text-xl {
+  font-family: var(--jpel-serif);
+  font-weight: 400;
+}
+
+/* Paperitausta sille kääreelle, joka peittää bodyn taustan. */
+html:not(.dark) body > .min-h-screen.bg-harmaa {
+  background-color: var(--jpel-paper);
+  color: var(--jpel-ink);
+}
+
+/* Yläpalkki ja footer vihreiksi myös tummassa tilassa. */
+body > .min-h-screen > .sticky.top-0.bg-gray-800,
+body > .min-h-screen > .sticky.top-0 nav.bg-gray-800,
+nav.bg-gray-800 > div.bg-gray-800,
+body > .min-h-screen > footer.bg-gray-800 {
+  background-color: var(--jpel-green);
+  color: var(--jpel-cream);
+}
+
+nav.bg-gray-800 .text-white,
+footer.bg-gray-800.text-white {
+  color: var(--jpel-cream);
+}
+
+/* Peittää pudotusvalikon nykyisen siniharmaan taustan. */
+#mobileMenu .links li > ul.dropdown-content {
+  background-color: var(--jpel-green);
+}
+
+/* Julkaisukortit: tunnistetaan kortin sisällä olevasta kategoriarivistä. */
+#content div.bg-white.w-full.p-3:has(> div.relative > [id="categories"]) {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  border: 1px solid transparent;
+}
+
+#content div.bg-white.w-full.p-3:has(> div.relative > [id="categories"]):hover {
+  transform: none;
+}
+
+html:not(.dark) #content
+  div.bg-white.w-full.p-3:has(> div.relative > [id="categories"]) {
+  background-color: var(--jpel-sage);
+  border-color: var(--jpel-line);
+}
+
+html:not(.dark) #content
+  div.bg-white.w-full.p-3:has(> div.relative > [id="categories"])
+  :is(.text-gray-900, .text-gray-700) {
+  color: var(--jpel-ink);
+}
+
+html:not(.dark) #content
+  div.bg-white.w-full.p-3:has(> div.relative > [id="categories"])
+  .text-gray-600 {
+  color: var(--jpel-muted);
+}
+
+/* Varjottoman kortin hover: alleviivaa otsikko nostamatta laatikkoa. */
+#content div.bg-white.w-full.p-3:has(> div.relative > [id="categories"])
+  > div.relative > a:is(:hover, :focus-visible) > div.font-bold.text-xl {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+/* Kansikuvan jälkeinen esittelylaatikko saa v2:n hiekan sävyn. */
+#content #randImg + div.flex.bg-white {
+  border-radius: 0 !important;
+  border: 1px solid transparent;
+}
+
+html:not(.dark) #content #randImg + div.flex.bg-white {
+  background-color: var(--jpel-sand);
+  border-color: var(--jpel-sand-line);
+  color: var(--jpel-ink);
+}
+
+
 }
