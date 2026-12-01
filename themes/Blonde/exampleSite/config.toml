@@ -19,7 +19,7 @@ enableRobotsTXT = true
 [params]
 # Base color of the website.
 # https://tailwindcss.com/docs/background-color
-base_color = "metsa"
+base_color = "bg-gray-800"
 
 #Site description
 description = "Blonde theme for Hugo."
