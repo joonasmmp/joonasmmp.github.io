@@ -4339,6 +4339,8 @@ video {
     background-color: rgb(59 130 246 / var(--tw-bg-opacity));
   }
 
+/// OMAA SETTIÄ
+
 .bg-white {
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity));
@@ -4387,4 +4389,35 @@ video {
   background-color: rgb(37 99 235 / var(--tw-bg-opacity));
 }
 
+}
+
+
+/* Julkaisukortit ja kansikuvan alla oleva esittelylaatikko */
+#content div.w-full.p-3:has(> div.relative > [id="categories"]),
+#content #randImg + div.flex.w-full.p-3 {
+  border: 1px solid #b6c1b6;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Esittelylaatikolle lämpimämpi reunus vaaleassa tilassa */
+html:not(.dark) #content #randImg + div.flex.w-full.p-3 {
+  border-color: #c5baa4;
+}
+
+/* Kortti ei nouse hiirellä. Otsikon alleviivaus kertoo, että se on linkki. */
+#content div.w-full.p-3:has(> div.relative > [id="categories"]):hover {
+  transform: none;
+}
+
+#content div.w-full.p-3:has(> div.relative > [id="categories"])
+  > div.relative > a:is(:hover, :focus-visible) > div.font-bold.text-xl {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+/* Tummassa tilassa hillitympi reunus */
+html.dark #content div.w-full.p-3:has(> div.relative > [id="categories"]),
+html.dark #content #randImg + div.flex.w-full.p-3 {
+  border-color: #3a4340;
 }
