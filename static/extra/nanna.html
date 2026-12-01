@@ -598,7 +598,6 @@ qbank = shufflee(qbank);
  	function beginActivity() {
     $("#cardArea").empty();
     $("#cardArea").append('<div id="card1" class="card">' + qbank[currentQuestion] + '</div>');
-    $("#card1").css("background-color", "#1F2937");
     if (currentQuestion == qbank.length) {
       $("#cardArea").empty();
       $("#buttonArea").empty();
@@ -620,77 +619,396 @@ qbank = shufflee(qbank);
 </script>
 
 <style>
-   #cardArea{
+  /* =========================================
+   QUESTION CARDS
+   ========================================= */
+
+#cardArea {
     width: 95%;
-    height: 300px;
-    margin: auto;
-    margin-top: 20px;
+    max-width: 760px;
+    height: 320px;
+    margin: 25px auto 0;
     position: relative;
-    overflow: hidden;
-   }
+    overflow: visible;
+}
 
-   .card{
+/* Kysymyskortti */
+
+#cardArea .card {
+    box-sizing: border-box;
     width: 100%;
-    height: 300px;
+    height: 100%;
     position: absolute;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px;
     text-align: center;
-    font-size: 1.3em;
-    color: #efefef;
-    cursor: pointer;
-    padding: 1em;
+
+    font-family: inherit;
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+
+    color: #273f34;
+    background: #e4eee0 !important;
+
+    border: 1px solid #c5d8c0;
+    border-radius: 22px;
+
+    box-shadow:
+        0 8px 0 #cbd9c5,
+        0 15px 25px rgba(40, 70, 45, 0.12);
+
+    cursor: default;
+
+    animation: cardAppear 0.35s ease-out;
+}
+
+/* Koriste kortin yläosassa */
+
+#cardArea .card::before {
+    content: "♡";
+    position: absolute;
+    top: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 46px;
+    height: 46px;
+
     display: flex;
     justify-content: center;
     align-items: center;
-   }
-   
-   #nextButton{
-    width:40%;
-    text-align: center;
-    font-size: 1em;
-    padding:10px;
-    cursor: pointer;
-    color: #efefef;
-    margin: auto;
-    margin-top: 1.4em;
-    background-color: #1F2937;
-    border: 1px solid  #000000;
-    font: inherit;
-   }
-   
-   #restartButton{
-    width: 40%;
-    text-align: center;
-    font-size: 1em;
-    padding: 10px;
-    cursor: pointer;
-    color: #efefef;
-    margin: auto;
-    background-color: #1F2937;
-    border: 1px solid  #000000;
-    font: inherit;
-   }
 
-  div#done {
-    width: 100%;
-    height: 300px;
+    font-size: 28px;
+    font-weight: 400;
+
+    color: #c98478;
+    background: #fffaf1;
+
+    border-radius: 50%;
+
+    box-shadow: 0 3px 10px rgba(40, 70, 45, 0.08);
+}
+
+/* Koriste kortin alaosassa */
+
+#cardArea .card::after {
+    content: "✦  ✳  ✦";
+
     position: absolute;
-    text-align: center;
-    font-size: 1.3em;
-    color: black;
-    cursor: pointer;
-    padding: 1em;
-    background-color: white;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 8px;
+
+    color: #8eaa8b;
+    white-space: nowrap;
+}
+
+/* Kortin ilmestymisanimaatio */
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* =========================================
+   BUTTON AREA
+   ========================================= */
+
+#buttonArea {
+    width: 95%;
+    max-width: 760px;
+    margin: 30px auto 0;
+
     display: flex;
     justify-content: center;
     align-items: center;
-  }
+}
 
-   #hello{
-    background: url(/img/kansikuvat/kurssivalikot/flashcard.jpg);
-    border-radius: 0.5rem 0.5rem 0rem 0rem;
-  }
-  
-  #hello h {
-    font-size: 2.5em!important;
-  }
+
+/* =========================================
+   NEXT QUESTION BUTTON
+   ========================================= */
+
+#nextButton,
+#restartButton {
+    box-sizing: border-box;
+
+    width: auto;
+    min-width: 190px;
+    max-width: 100%;
+
+    padding: 15px 28px;
+    margin: 0 auto;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+
+    text-align: center;
+
+    color: #fffaf1;
+    background: #355e4b;
+
+    border: none;
+    border-radius: 13px;
+
+    box-shadow: 0 4px 0 #244634;
+
+    cursor: pointer;
+    user-select: none;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Nuoli painikkeeseen */
+
+#nextButton::after {
+    content: "→";
+    font-size: 1.3rem;
+    font-weight: 400;
+    transition: transform 0.2s ease;
+}
+
+/* Uudelleenaloituksen symboli */
+
+#restartButton::after {
+    content: "↻";
+    font-size: 1.3rem;
+    font-weight: 400;
+}
+
+/* Hover */
+
+#nextButton:hover,
+#restartButton:hover {
+    background: #426e57;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 #244634;
+}
+
+#nextButton:hover::after {
+    transform: translateX(4px);
+}
+
+/* Painallus */
+
+#nextButton:active,
+#restartButton:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #244634;
+}
+
+/* Näppäimistökohdistus */
+
+#nextButton:focus-visible,
+#restartButton:focus-visible {
+    outline: 3px solid #c98478;
+    outline-offset: 5px;
+}
+
+
+/* =========================================
+   COMPLETED ACTIVITY
+   ========================================= */
+
+#cardArea #done {
+    box-sizing: border-box;
+
+    width: 100%;
+    height: 100%;
+    position: absolute;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 35px;
+
+    text-align: center;
+    font-family: inherit;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+
+    color: #355e4b;
+    background: #e4eee0;
+
+    border: 1px solid #c5d8c0;
+    border-radius: 22px;
+
+    box-shadow:
+        0 8px 0 #cbd9c5,
+        0 15px 25px rgba(40, 70, 45, 0.12);
+
+    animation: cardAppear 0.35s ease-out;
+}
+
+#cardArea #done::before {
+    content: "✿";
+    display: block;
+
+    margin-bottom: 20px;
+
+    font-size: 3rem;
+    font-weight: 400;
+    color: #8eaa8b;
+}
+
+
+/* =========================================
+   HELLO / HEADER
+   ========================================= */
+
+#hello {
+    background-image: url("/img/kansikuvat/kurssivalikot/flashcard.jpg");
+    background-position: center;
+    background-size: cover;
+
+    border-radius: 0.75rem 0.75rem 0 0;
+}
+
+#hello h {
+    font-size: 2.5em !important;
+}
+
+
+/* =========================================
+   DARK MODE
+   ========================================= */
+
+html.dark #cardArea .card,
+html.dark #cardArea #done {
+    color: #e9f0e7;
+    background: #304a39 !important;
+
+    border-color: #4e6a51;
+
+    box-shadow:
+        0 8px 0 #263b2e,
+        0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+html.dark #cardArea .card::before {
+    color: #ab675c;
+    background: #e6e6d8;
+}
+
+html.dark #cardArea .card::after {
+    color: #9fb79d;
+}
+
+html.dark #cardArea #done::before {
+    color: #9fb79d;
+}
+
+html.dark #nextButton,
+html.dark #restartButton {
+    color: #fffaf1;
+    background: #567e62;
+
+    box-shadow: 0 4px 0 #294632;
+}
+
+html.dark #nextButton:hover,
+html.dark #restartButton:hover {
+    background: #668f71;
+    box-shadow: 0 6px 0 #294632;
+}
+
+html.dark #nextButton:active,
+html.dark #restartButton:active {
+    box-shadow: 0 1px 0 #294632;
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 600px) {
+
+    #cardArea {
+        width: 100%;
+        height: 300px;
+        margin-top: 20px;
+    }
+
+    #cardArea .card,
+    #cardArea #done {
+        padding: 75px 22px 60px;
+        font-size: clamp(1.2rem, 5vw, 1.5rem);
+        border-radius: 18px;
+    }
+
+    #cardArea .card::before {
+        top: 18px;
+        width: 40px;
+        height: 40px;
+        font-size: 24px;
+    }
+
+    #cardArea .card::after {
+        bottom: 18px;
+        font-size: 15px;
+    }
+
+    #buttonArea {
+        width: 100%;
+        margin-top: 28px;
+    }
+
+    #nextButton,
+    #restartButton {
+        width: 100%;
+        min-width: 0;
+        padding: 15px 20px;
+    }
+}
+
+
+/* =========================================
+   REDUCED MOTION
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #cardArea .card,
+    #cardArea #done {
+        animation: none;
+    }
+
+    #nextButton,
+    #restartButton,
+    #nextButton::after {
+        transition: none;
+    }
+}
   </style>
