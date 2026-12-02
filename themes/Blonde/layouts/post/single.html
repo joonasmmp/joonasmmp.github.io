@@ -41,14 +41,14 @@
                     {{ end }}
                 </aside>
             </div>
-            <div class="bg-white dark:bg-warmgray-900 p-5 my-4" style="border-radius: 0.5em;overflow: hidden;
+            <div class="bg-paperi dark:bg-warmgray-900 p-5 my-4" style="border-radius: 0.5em;overflow: hidden;
             margin-bottom: 1.25em; height: fit-content;">
                 <div class="grid grid-cols-1">
                     <div class="col-span-1">
                         {{ with .PrevInSection }}
                         <a class="previous lg:text-1xl" href="{{.Permalink}}">
-                            <div
-                                class="transition-colors duration-300 border border-gray-600 hover:border-black h-auto m-3 text-center py-3 lg:py-1">
+                            <div style="border:1px solid #b6c1b6;"
+                                class="transition-colors duration-300 border hover:border-black h-auto m-3 text-center py-3 lg:py-1">
                                 <span class="icon-keyboard_arrow_left"></span> {{.Title}}
                             </div>
                         </a>
@@ -56,8 +56,8 @@
                     </div>
                     {{ with .NextInSection }}
                     <a class="next lg:text-1xl" href="{{.Permalink}}">
-                        <div
-                            class="transition-colors duration-300 col-span-1 border border-gray-600 hover:border-black h-auto m-3 text-center py-3 lg:py-1">
+                        <div style="border:1px solid #b6c1b6;"
+                            class="transition-colors duration-300 col-span-1 border hover:border-black h-auto m-3 text-center py-3 lg:py-1">
                             {{.Title}} <span class="icon-keyboard_arrow_right"></span>
                         </div>
                     </a>

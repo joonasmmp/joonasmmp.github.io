@@ -111,6 +111,6 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
 }
 
 .content blockquote {
-  background-color: #eee8da;
+  background-color: #eee8da !important;
   padding: 0.5rem 1rem;
 }
