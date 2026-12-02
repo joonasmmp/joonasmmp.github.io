@@ -45,7 +45,6 @@ layout: tehtava
 #pa-flashcards .pa-toolbar button { border:1px solid #b9c7bc; background:var(--pa-white); color:var(--pa-forest); border-radius:999px; padding:.65rem 1rem; font-weight:750; cursor:pointer; }
 #pa-flashcards .pa-toolbar button:hover { border-color:var(--pa-forest); }
 #pa-flashcards .pa-toolbar .pa-primary { background:var(--pa-forest); color:white; border-color:var(--pa-forest); }
-#pa-flashcards button:focus-visible { outline:3px solid #d1923a; outline-offset:3px; }
 #pa-flashcards .pa-card { display:block; width:100%; min-height:390px; padding:0; border:0; background:transparent; perspective:1200px; cursor:pointer; color:inherit; text-align:left; }
 #pa-flashcards .pa-card-inner { position:relative; display:block; width:100%; min-height:390px; transition:transform .55s ease; transform-style:preserve-3d; }
 #pa-flashcards .pa-card.is-flipped .pa-card-inner { transform:rotateY(180deg); }
@@ -61,6 +60,12 @@ layout: tehtava
 #pa-flashcards .pa-status { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem 1rem; padding:.85rem .25rem 0; color:#52675e; font-size:.87rem; }
 @media (max-width:560px) { #pa-flashcards .pa-card,#pa-flashcards .pa-card-inner { min-height:440px; } #pa-flashcards .pa-status { justify-content:center; text-align:center; } }
 @media (prefers-reduced-motion:reduce) { #pa-flashcards .pa-card-inner { transition:none; } }
+#pa-flashcards *:focus,
+#pa-flashcards *:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
 </style>
 
 <script>
