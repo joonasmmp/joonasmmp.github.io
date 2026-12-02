@@ -50,6 +50,11 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
   color: #e0e9dd;
 }
 
+.dark #content .jpel-hero {
+    background: #1E2022;
+    border: 1px solid #181a1b
+}
+
 .jpel-hero-mark {
   color: #aabf9b;
   font: normal clamp(3rem, 8vw, 7rem) / 0.9 Georgia, serif;
@@ -103,4 +108,9 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
 /* Tumma tila */
 .dark #kilu-logo {
   filter: invert(0.9);
+}
+
+.content blockquote {
+  background-color: #eee8da;
+  padding: 0.5rem 1rem;
 }
