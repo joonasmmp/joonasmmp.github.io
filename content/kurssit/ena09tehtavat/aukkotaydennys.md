@@ -20,10 +20,8 @@ layout: tehtava
     <span class="pa-card-inner">
       <span class="pa-face pa-front">
         <span class="pa-text" data-front></span>
-        <span class="pa-hint">Näytä vastaus</span>
       </span>
       <span class="pa-face pa-back">
-        <span class="pa-label">Vastaus</span>
         <span class="pa-text pa-answer" data-answer></span>
         <span class="pa-explanation" data-explanation></span>
       </span>
