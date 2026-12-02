@@ -9,12 +9,6 @@ layout: tehtava
 
 {{< rawhtml >}}
 <div id="pa-flashcards" class="pa-app">
-  <div class="pa-heading">
-    <p class="pa-kicker">Produktiivinen aukkotäydennys</p>
-    <h2>Harjoittele peruskielioppia</h2>
-    <p>Täydennä lause mielessäsi ja käännä kortti nähdäksesi vastauksen sekä selityksen.</p>
-  </div>
-
   <div class="pa-toolbar" aria-label="Korttien ohjaimet">
     <button type="button" data-action="prev" aria-label="Edellinen kortti">← Edellinen</button>
     <button type="button" data-action="flip" class="pa-primary">Käännä kortti</button>
@@ -25,7 +19,6 @@ layout: tehtava
   <button type="button" class="pa-card" data-action="flip" aria-label="Käännä flashcard" aria-pressed="false">
     <span class="pa-card-inner">
       <span class="pa-face pa-front">
-        <span class="pa-label">Täydennä lause</span>
         <span class="pa-text" data-front></span>
         <span class="pa-hint">Näytä vastaus</span>
       </span>
@@ -33,7 +26,6 @@ layout: tehtava
         <span class="pa-label">Vastaus</span>
         <span class="pa-text pa-answer" data-answer></span>
         <span class="pa-explanation" data-explanation></span>
-        <span class="pa-hint">Palaa tehtävään</span>
       </span>
     </span>
   </button>
@@ -59,7 +51,7 @@ layout: tehtava
 #pa-flashcards .pa-card { display:block; width:100%; min-height:390px; padding:0; border:0; background:transparent; perspective:1200px; cursor:pointer; color:inherit; text-align:left; }
 #pa-flashcards .pa-card-inner { position:relative; display:block; width:100%; min-height:390px; transition:transform .55s ease; transform-style:preserve-3d; }
 #pa-flashcards .pa-card.is-flipped .pa-card-inner { transform:rotateY(180deg); }
-#pa-flashcards .pa-face { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:1.1rem; padding:clamp(1.5rem,5vw,3.5rem); border:2px solid var(--pa-sand); border-radius:24px; box-shadow:0 12px 32px rgba(24,49,41,.12); backface-visibility:hidden; -webkit-backface-visibility:hidden; }
+#pa-flashcards .pa-face { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:flex-start; align-items:center; gap:1.1rem; padding:clamp(4.25rem,9vw,5.75rem) clamp(1.5rem,5vw,3.5rem) clamp(1.5rem,5vw,3.5rem); border:2px solid var(--pa-sand); border-radius:24px; box-shadow:0 12px 32px rgba(24,49,41,.12); backface-visibility:hidden; -webkit-backface-visibility:hidden; }
 #pa-flashcards .pa-front { background:linear-gradient(145deg,var(--pa-cream),#f3eddd); }
 #pa-flashcards .pa-back { background:linear-gradient(145deg,var(--pa-forest),#315e49); color:white; transform:rotateY(180deg); }
 #pa-flashcards .pa-label { font-size:.78rem; font-weight:850; letter-spacing:.1em; text-transform:uppercase; opacity:.72; }
