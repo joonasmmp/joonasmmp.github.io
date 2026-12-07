@@ -116,7 +116,7 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
 }
 
 .dark #pa-flashcards .pa-face.pa-front {
-  background-color: #193f33 !important;
+  background: linear-gradient(145deg, #263b32, #1b2d25);
   color: #fff9e9 !important;
 }
 
