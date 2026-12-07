@@ -115,12 +115,12 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
   padding: 0.5rem 1rem;
 }
 
-.dark #pa-flashcards .pa-front {
-  background: #193f33;
-  color: #fff9e9;
+.dark #pa-flashcards .pa-face.pa-front {
+  background-color: #193f33 !important;
+  color: #fff9e9 !important;
 }
 
-.dark #pa-flashcards .pa-front {
-  background: #275e4d;
-  color: #fff9e9;
+.dark #pa-flashcards .pa-face.pa-back {
+  background-color: #275e4d !important;
+  color: #fff9e9 !important;
 }
