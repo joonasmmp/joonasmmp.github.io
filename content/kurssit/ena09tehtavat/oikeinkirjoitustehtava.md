@@ -303,7 +303,7 @@ var answers = {
 "q41": ["affect"],
 "q42": ["beautiful"],
 "q43": ["thoroughly"],
-"q44": ["the Samis"],
+"q44": ["the Samis", "the Sami people"],
 "q45": ["Lapp"],
 "q46": ["develop"],
 "q47": ["surprise"],
