@@ -29,7 +29,6 @@ Kirjoitelmatehtävissä opiskelija asetetaan usein kuvitteelliseen viestintätil
 | Puhe | 7 | 12,5 % |
 | Hakemus tai muu kirje | 4 | 7,1 % |
 | Luova kertomus tai satu | 4 | 7,1 % |
-| Podcastin käsikirjoitus | 1 | 1,8 % |
 
 Luvut koskevat vain selvästi tunnistettavia tehtävänantoja, yhteenveto copilotilla.
 
