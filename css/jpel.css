@@ -124,3 +124,8 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
   background-color: #275e4d !important;
   color: #fff9e9 !important;
 }
+
+.content li {
+  padding-top: 0;
+  padding-bottom: 0;
+}
