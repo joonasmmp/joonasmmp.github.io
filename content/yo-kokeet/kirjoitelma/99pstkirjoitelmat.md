@@ -3,7 +3,7 @@ title: "Kirjoitelma"
 date: 2021-09-02
 draft: false
 type: page
-layout: ylioppilask
+layout: page
 ---
 
 > 16.2 What goes around comes around
