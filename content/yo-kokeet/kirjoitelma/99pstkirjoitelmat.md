@@ -6,7 +6,8 @@ type: page
 layout: page
 ---
 
-> 16.2 What goes around comes around
+> 16.2 
+What goes around comes around
 People online are discussing the idea of karma. Some people say you collect good or bad luck based on your decisions in life. This leads to good or bad things happening to you in the long run. Others say there is no such thing: good or bad things just happen randomly. Participate in the discussion and give your views.
 
 
@@ -22,12 +23,11 @@ Eeka Juusola 99p
 
 ---
 
-> 15.1 Are we alone in the universe? 99 p.
+> 15.1 
+Are we alone in the universe? 99 p.
 There is an online discussion about life in the universe, referencing two frequently cited points of view: Enrico Fermi’s paradox relating to the lack of contact with alien life forms and Frank Drake’s equation for the probability of discovering intelligent life. Here are some of the comments. Read them and write your own comment.
-
->>@Fermi_rules: I think Fermi was right when he asked “Where is everybody?”. The universe is really big and still nobody has ever visited Earth. So really, there are no aliens out there!
-
->>@Drake_4ever: Drake’s equation shows that if we just look hard enough, we can find the proof that there is intelligent life on other planets. The universe is huge and there is no way there is nobody out there!
+>@Fermi_rules: I think Fermi was right when he asked “Where is everybody?”. The universe is really big and still nobody has ever visited Earth. So really, there are no aliens out there!
+>@Drake_4ever: Drake’s equation shows that if we just look hard enough, we can find the proof that there is intelligent life on other planets. The universe is huge and there is no way there is nobody out there!
 
 
 While I think of the results of Drake's equation as intriguing, I don't think they should matter much when deciding what to research or what studies to fund. It seems extremely short-sighted to focus so heavily on finding life on other planets when we actually haven't even been able to protect the life on our own one. We shouldn't be wasting precious resources on something that science might never succeed in. The possibility of discovering intelligent life somewhere else is naturally interesting and anything having something to do with the so-called aliens gains a lot of attention from the public, which might help space research to receive more funding. Still, I find it unwise to make the search for life in space the main objective of research – especially when our history with keeping planets intact isn't great. 
