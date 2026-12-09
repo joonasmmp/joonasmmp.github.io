@@ -3,7 +3,7 @@ title: "Kirjoitelma"
 date: 2021-09-02
 draft: false
 type: page
-layout: single
+layout: tehtava
 ---
 
 ## 16.2: What goes around comes around
