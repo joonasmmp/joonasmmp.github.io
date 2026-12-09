@@ -1,6 +1,7 @@
 ---
-title: "Kirjoitelma"
-date: 2021-09-02
+title: "99 pisteen kirjoitelmia"
+subtitle: "Ota näistä mallia!"
+date: 2026-09-12
 draft: false
 type: page
 layout: tehtava
