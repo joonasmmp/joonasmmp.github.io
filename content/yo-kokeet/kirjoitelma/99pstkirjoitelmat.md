@@ -3,11 +3,11 @@ title: "Kirjoitelma"
 date: 2021-09-02
 draft: false
 type: page
-layout: page
+layout: single
 ---
 
->16.2: What goes around comes around
->
+## 16.2: What goes around comes around
+
 >People online are discussing the idea of karma. Some people say you collect good or bad luck based on your decisions in life. This leads to good or bad things happening to you in the long run. Others say there is no such thing: good or bad things just happen randomly. Participate in the discussion and give your views.
 
 
@@ -21,11 +21,10 @@ I think that wraps up my thoughts on the topic. The way I see it, karma is somet
 
 Eeka Juusola 99p
 
----
 
-> 15.1 
->Are we alone in the universe? 99 p.
-There is an online discussion about life in the universe, referencing two frequently cited points of view: Enrico Fermi’s paradox relating to the lack of contact with alien life forms and Frank Drake’s equation for the probability of discovering intelligent life. Here are some of the comments. Read them and write your own comment.
+## 15.1: Are we alone in the universe? 3/2026
+
+> There is an online discussion about life in the universe, referencing two frequently cited points of view: Enrico Fermi’s paradox relating to the lack of contact with alien life forms and Frank Drake’s equation for the probability of discovering intelligent life. Here are some of the comments. Read them and write your own comment.
 >
 >>@Fermi_rules: I think Fermi was right when he asked “Where is everybody?”. The universe is really big and still nobody has ever visited Earth. So really, there are no aliens out there!
 >>
