@@ -39,8 +39,6 @@ Lisäksi kokeissa esiintyy esseitä, mielipidetekstejä sekä vapaamuotoisia poh
 
 Verkkokeskusteluun osallistuminen on yksi selvimmin toistuvista tehtävämuodoista.
 
-Esimerkkejä:
-
 | Koe | Aihe |
 |---|---|
 | Kevät 2020 | Historiallisten tapahtumien syyt |
@@ -54,7 +52,6 @@ Esimerkkejä:
 
 Näissä tehtävissä opiskelijan tulee tavallisesti ottaa kantaa, reagoida annettuun näkemykseen, perustella oma mielipiteensä ja käyttää tilanteeseen sopivaa tyyliä.
 
----
 
 ## 2. Mitkä teemat toistuvat?
 
@@ -76,7 +73,7 @@ Teemat voivat olla osittain päällekkäisiä, esimerkiksi tekoälyä käsittele
 
 ### Teknologia: hyöty vai haitta?
 
-Teknologia on esiintynyt kirjoitelmissa useita kertoja, mutta näkökulma on vaihdellut. EJA5 on siis erittäin tärkeä kurssi.
+Teknologia on esiintynyt kirjoitelmissa useita kertoja, mutta näkökulma on vaihdellut. ENA5 on siis erittäin tärkeä kurssi.
 
 | Koe | Aihe |
 |---|---|
@@ -115,7 +112,6 @@ Ympäristöaiheet ovat olleet esillä useina vuosina (ENA7).
 
 Ympäristötehtävissä opiskelijaa pyydetään usein esittämään ratkaisuja ongelmiin, arvioimaan vaihtoehtoja tai perustelemaan oma näkemyksensä.
 
----
 
 ## 3. Miten tehtävänannot ovat muuttuneet?
 
@@ -197,7 +193,6 @@ Ennen kirjoittamista kannattaa tunnistaa neljä asiaa:
 
 Erityisesti viimeinen kohta on tärkeä, sillä hyväkään englannin kieli ei korvaa tehtävänannon puutteellista noudattamista. Lue tehtävänanto ennen ja jälkeen kirjoittamista!
 
----
 
 ## 5. Mitä kannattaa harjoitella ennen ylioppilaskoetta?
 
