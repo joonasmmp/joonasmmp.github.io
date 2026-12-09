@@ -25,15 +25,15 @@ Kirjoitelmatehtävissä opiskelija asetetaan usein kuvitteelliseen viestintätil
 
 | Tekstilaji tai tehtävämuoto | Esiintymisiä | Osuus tehtävistä |
 |---|---:|---:|
-| Verkkokeskusteluun tai foorumiin vastaaminen | 9 | 16,1 % |
+| Verkkokeskusteluun vastaaminen | 9 | 16,1 % |
 | Puhe | 7 | 12,5 % |
-| Hakemus- tai muu kirje | 4 | 7,1 % |
+| Hakemus tai muu kirje | 4 | 7,1 % |
 | Luova kertomus tai satu | 4 | 7,1 % |
 | Podcastin käsikirjoitus | 1 | 1,8 % |
 
 Luvut koskevat vain selvästi tunnistettavia tehtävänantoja, yhteenveto copilotilla.
 
-Lisäksi kokeissa esiintyy runsaasti esseitä, mielipidetekstejä sekä vapaamuotoisia pohdinta- ja kuvailutehtäviä.
+Lisäksi kokeissa esiintyy esseitä, mielipidetekstejä sekä vapaamuotoisia pohdinta- ja kuvailutehtäviä, jotka eivät mene yllä mainittuihin tekstilajeihin.
 
 ### Verkkokeskustelu on erityisen yleinen
 
