@@ -134,3 +134,8 @@ html.dark #content #randImg + div.flex.w-full.p-3 {
   margin-top: 0;
   margin-bottom: 0;
 }
+
+.dark .content blockquote {
+  background-color: #1E2022 !important;
+  padding: 0.5rem 1rem;
+}
