@@ -20,7 +20,7 @@ Alla on suuntaa-antava arvio siitä, miten eri kielioppirakenteet painottuvat pi
 | **Sananmuodostus ja sanaluokat** | **9 %** | **Syksy 2025, tehtävä 14:** *The book has ___ more material*<br>A) superficially<br>B) substantially<br>C) sedentarily<br>**Vastaus: B) substantially** |
 | **Passiivi** | **6 %** | **Syksy 2025, tehtävä 15:** *considerable effort ___ made*<br>A) has<br>B) have<br>**C) has been**<br>D) have been<br>E) – |
 | **Modaaliverbit ja ehtolauseet** | **6 %** | **Syksy 2025, tehtävä 14:** *these ___ be regarded as the solutions*<br>A) ought<br>B) will<br>**C) may** |
-| **Muut rakenteet** | **5 %** | **Syksy 2025, tehtävä 14:** *___ the fields and sources do not depend explicitly on time*<br>**A) when**<br>B) why<br>C) how |
+| **Muut rakenteet** | **5 %** | **Syksy 2025, tehtävä 14:** ___ the fields and sources do not depend explicitly on time<br>**A) when**<br>B) why<br>C) how |
 
 ### Mitä kannattaa harjoitella?
 
