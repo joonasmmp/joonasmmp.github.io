@@ -17,7 +17,7 @@ Alla on suuntaa-antava arvio siitä, miten eri kielioppirakenteet painottuvat pi
 | **Idiomit, fraasiverbit ja kollokaatiot** | **15 %** | **Syksy 2025, tehtävä 13.5:** *bear fruit*<br>A) pay in<br>**B) pay off**<br>C) pay up|
 | **Pronominit ja relatiivilauseet** | **11 %** | **Syksy 2025, tehtävä 14:** *the broad basis upon ___ the rest of the book builds*<br>A) that<br>**B) which**<br>C) what |
 | **Artikkelit ja substantiivirakenteet** | **10 %** | **Syksy 2025, tehtävä 14:** *Prerequisites for this book are ___ of Electricity and Magnetism*<br>**A) a knowledge**<br>B) knowing<br>C) the know|
-| **Sananmuodostus ja sanaluokat** | **9 %** | **Syksy 2025, tehtävä 14:** *The book has ___ more material*<br>A) superficially<br>B) substantially<br>C) sedentarily<br>**Vastaus: B) substantially** |
+| **Sananmuodostus ja sanaluokat** | **9 %** | **Syksy 2025, tehtävä 14:** *The book has ___ more material*<br>A) superficially<br>**B) substantially**<br>C) sedentarily|
 | **Passiivi** | **6 %** | **Syksy 2025, tehtävä 15:** *considerable effort ___ made*<br>A) has<br>B) have<br>**C) has been**<br>D) have been<br>E) – |
 | **Modaaliverbit ja ehtolauseet** | **6 %** | **Syksy 2025, tehtävä 14:** *these ___ be regarded as the solutions*<br>A) ought<br>B) will<br>**C) may** |
 | **Muut rakenteet** | **5 %** | **Syksy 2025, tehtävä 14:** ___ the fields and sources do not depend explicitly on time<br>**A) when**<br>B) why<br>C) how |
