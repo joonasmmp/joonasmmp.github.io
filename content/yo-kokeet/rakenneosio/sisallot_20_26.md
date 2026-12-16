@@ -12,22 +12,21 @@ Alla on suuntaa-antava arvio siitä, miten eri kielioppirakenteet painottuvat pi
 
 | Kielioppikohta | Arvioitu osuus | Esimerkki yo-kokeesta |
 |---|---:|---|
-| **Prepositiot ja rektiot** | **19 %** | **Syksy 2025, tehtävä 14:** *an outgrowth ___ a course*<br>A) at<br>B) from<br>C) in<br>**Vastaus: B) from** |
-| **Aikamuodot ja verbimuodot** | **19 %** | **Syksy 2025, tehtävä 14:** *which the author ___ to final-year graduates*<br>A) were to give<br>B) was given<br>C) has been giving<br>**Vastaus: C) has been giving** |
-| **Idiomit, fraasiverbit ja kollokaatiot** | **15 %** | **Syksy 2025, tehtävä 13.5:** *bear fruit*<br>A) pay in<br>B) pay off<br>C) pay up<br>**Vastaus: B) pay off** |
-| **Pronominit ja relatiivilauseet** | **11 %** | **Syksy 2025, tehtävä 14:** *the broad basis upon ___ the rest of the book builds*<br>A) that<br>B) which<br>C) what<br>**Vastaus: B) which** |
-| **Artikkelit ja substantiivirakenteet** | **10 %** | **Syksy 2025, tehtävä 14:** *Prerequisites for this book are ___ of Electricity and Magnetism*<br>A) a knowledge<br>B) knowing<br>C) the know<br>**Vastaus: A) a knowledge** |
+| **Prepositiot** | **19 %** | **Syksy 2025, tehtävä 14:** *an outgrowth ___ a course*<br>A) at<br>**B) from**<br>C) in|
+| **Aikamuodot ja verbimuodot** | **19 %** | **Syksy 2025, tehtävä 14:** *which the author ___ to final-year graduates*<br>A) were to give<br>B) was given<br>**C) has been giving**|
+| **Idiomit, fraasiverbit ja kollokaatiot** | **15 %** | **Syksy 2025, tehtävä 13.5:** *bear fruit*<br>A) pay in<br>**B) pay off**<br>C) pay up|
+| **Pronominit ja relatiivilauseet** | **11 %** | **Syksy 2025, tehtävä 14:** *the broad basis upon ___ the rest of the book builds*<br>A) that<br>**B) which**<br>C) what |
+| **Artikkelit ja substantiivirakenteet** | **10 %** | **Syksy 2025, tehtävä 14:** *Prerequisites for this book are ___ of Electricity and Magnetism*<br>**A) a knowledge**<br>B) knowing<br>C) the know|
 | **Sananmuodostus ja sanaluokat** | **9 %** | **Syksy 2025, tehtävä 14:** *The book has ___ more material*<br>A) superficially<br>B) substantially<br>C) sedentarily<br>**Vastaus: B) substantially** |
-| **Passiivi** | **6 %** | **Syksy 2025, tehtävä 15:** *considerable effort ___ made*<br>A) has<br>B) have<br>C) has been<br>D) have been<br>E) –<br>**Vastaus: C) has been** |
-| **Modaaliverbit ja ehtolauseet** | **6 %** | **Syksy 2025, tehtävä 14:** *these ___ be regarded as the solutions*<br>A) ought<br>B) will<br>C) may<br>**Vastaus: C) may** |
-| **Muut rakenteet** | **5 %** | **Syksy 2025, tehtävä 14:** *___ the fields and sources do not depend explicitly on time*<br>A) when<br>B) why<br>C) how<br>**Vastaus: A) when** |
-| **Yhteensä** | **100 %** | |
+| **Passiivi** | **6 %** | **Syksy 2025, tehtävä 15:** *considerable effort ___ made*<br>A) has<br>B) have<br>**C) has been**<br>D) have been<br>E) – |
+| **Modaaliverbit ja ehtolauseet** | **6 %** | **Syksy 2025, tehtävä 14:** *these ___ be regarded as the solutions*<br>A) ought<br>B) will<br>**C) may** |
+| **Muut rakenteet** | **5 %** | **Syksy 2025, tehtävä 14:** *___ the fields and sources do not depend explicitly on time*<br>**A) when**<br>B) why<br>C) how |
 
 ### Mitä kannattaa harjoitella?
 
 Arvion perusteella erityisesti seuraavat kokonaisuudet ovat tärkeitä:
 
-1. **Prepositiot ja rektiot:** Verbien, adjektiivien ja substantiivien yhteydessä käytettävät prepositiot.
+1. **Prepositiot:** Verbien, adjektiivien ja substantiivien yhteydessä käytettävät prepositiot.
 2. **Aikamuodot ja verbimuodot:** Erityisesti perfekti, imperfekti, kestomuodot, infinitiivi ja ing-muoto.
 3. **Idiomit ja kollokaatiot:** Vakiintuneet sanayhdistelmät ja fraasiverbit.
 4. **Pronominit ja relatiivilauseet:** Erityisesti relatiivipronominit ja prepositioiden käyttö relatiivilauseissa.
