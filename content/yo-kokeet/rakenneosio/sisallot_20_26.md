@@ -12,15 +12,15 @@ Alla on suuntaa-antava arvio siitä, miten eri kielioppirakenteet painottuvat pi
 
 | Kielioppikohta | Arvioitu osuus | Esimerkki yo-kokeesta |
 |---|---:|---|
-| **Prepositiot** | **19 %** | **Syksy 2025, tehtävä 14:** *an outgrowth ___ a course*<br>A) at<br>**B) from**<br>C) in|
+| **Prepositiot ja rektiot** | **19 %** | **Kevät 2024, tehtävä 16:** *he'd fallen behind ___ his projects*<br>A) from<br>**B) on**<br>C) of|
 | **Aikamuodot ja verbimuodot** | **19 %** | **Syksy 2025, tehtävä 14:** *which the author ___ to final-year graduates*<br>A) were to give<br>B) was given<br>**C) has been giving**|
 | **Idiomit, fraasiverbit ja kollokaatiot** | **15 %** | **Syksy 2025, tehtävä 13.5:** *bear fruit*<br>A) pay in<br>**B) pay off**<br>C) pay up|
 | **Pronominit ja relatiivilauseet** | **11 %** | **Syksy 2025, tehtävä 14:** *the broad basis upon ___ the rest of the book builds*<br>A) that<br>**B) which**<br>C) what |
 | **Artikkelit ja substantiivirakenteet** | **10 %** | **Syksy 2025, tehtävä 14:** *Prerequisites for this book are ___ of Electricity and Magnetism*<br>**A) a knowledge**<br>B) knowing<br>C) the know|
-| **Sananmuodostus ja sanaluokat** | **9 %** | **Syksy 2025, tehtävä 14:** *The book has ___ more material*<br>A) superficially<br>**B) substantially**<br>C) sedentarily|
+| **Sananmuodostus ja sanaluokat** | **9 %** | **Kevät 2020, tehtävä 15:** *This cultural fad is ___ baffling*<br>A) a slightest<br>**B) slightly**<br>C) the slightest|
 | **Passiivi** | **6 %** | **Syksy 2025, tehtävä 15:** *considerable effort ___ made*<br>A) has<br>B) have<br>**C) has been**<br>D) have been<br>E) – |
-| **Modaaliverbit ja ehtolauseet** | **6 %** | **Syksy 2025, tehtävä 14:** *these ___ be regarded as the solutions*<br>A) ought<br>B) will<br>**C) may** |
-| **Muut rakenteet** | **5 %** | **Syksy 2025, tehtävä 14:** ___ the fields and sources do not depend explicitly on time<br>**A) when**<br>B) why<br>C) how |
+| **Modaaliverbit ja ehtolauseet** | **6 %** | **Kevät 2020, tehtävä 15:** *then even the most ardent meat-eater ___ their habits*<br>A) changed<br>**B) might change**<br>C) would have changed|
+| **Muut rakenteet** | **5 %** | **Kevät 2024, tehtävä 16:** *the ___, based in New York City*<br>A) 31-years-old<br>B) 31-year old<br>**C) 31-year-old** |
 
 ### Mitä kannattaa harjoitella?
 
